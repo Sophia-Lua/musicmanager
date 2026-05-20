@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MusicFlow</string>
+    <string name="tab_all">All Music</string>
+    <string name="tab_genre">Genres</string>
+    <string name="tab_playlist">Playlists</string>
+    <string name="tab_discover">Discover</string>
+    <string name="search_hint">Search songs, artists, albums…</string>
+    <string name="play_all">Play All</string>
+    <string name="add_to_playlist">Add to Playlist</string>
+    <string name="create_playlist">Create Playlist</string>
+    <string name="delete_playlist">Delete Playlist</string>
+    <string name="playlist_name_hint">Playlist name</string>
+    <string name="no_music">No music found</string>
+    <string name="connecting">Connecting to server…</string>
+    <string name="discovering">Discovering servers…</string>
+    <string name="server_found">Server found</string>
+    <string name="no_server">No server found</string>
+    <string name="connect">Connect</string>
+    <string name="player_title">Now Playing</string>
+</resources>

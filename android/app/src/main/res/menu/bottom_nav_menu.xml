@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nav_all" android:title="@string/tab_all" android:icon="@android:drawable/ic_media_play" />
+    <item android:id="@+id/nav_genre" android:title="@string/tab_genre" android:icon="@android:drawable/ic_menu_sort_by_size" />
+    <item android:id="@+id/nav_playlist" android:title="@string/tab_playlist" android:icon="@android:drawable/ic_menu_add" />
+    <item android:id="@+id/nav_discover" android:title="@string/tab_discover" android:icon="@android:drawable/ic_menu_share" />
+</menu>

@@ -1,0 +1,23 @@
+server:
+  port: 8080
+  host: "0.0.0.0"
+
+database:
+  path: "data/music.db"
+
+storage:
+  music_dir: "static/uploads"
+  max_upload_size: 52428800
+
+cors:
+  allowed_origins:
+    - "*"
+
+mdns:
+  enabled: true
+  service_name: "MusicFlow"
+  service_type: "_musicflow._tcp"
+  domain: ""
+  info:
+    - "version=1.0"
+    - "platform=web"
